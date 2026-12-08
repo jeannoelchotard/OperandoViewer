@@ -19,7 +19,9 @@ animations (requires ffmpeg installed on the machine), and CSV / Excel
 files of the data (for Origin, Excel...).
 
 Author: Jean-Noël Chotard (Insight Instruments / UPJV)
-License: MIT (see the LICENSE file)
+Copyright (c) 2026 Jean-Noël Chotard
+License: MIT with the Commons Clause: free to use, but not to be sold.
+Full text: https://github.com/jeannoelchotard/OperandoViewer/blob/main/LICENSE
 """
 
 import os
@@ -57,7 +59,7 @@ HL_PALETTE = ["#FF45B2", "#E53935", "#FB8C00", "#43A047", "#00ACC1", "#5270FF", 
 ECHEM_WSPACE = 0.16          # gap between the diffraction axes and the electrochemistry panel
 CONTOUR_ECHEM_WSPACE = 0.30  # wider on the contour plot, to leave room for the colorbar and its label
 
-__version__ = "1.0.3"
+__version__ = "1.0.4"
 PROJECT_URL = "https://github.com/jeannoelchotard/OperandoViewer"
 SITE_URL = "https://jeannoelchotard.github.io/OperandoViewer/"
 AUTHOR_NAME = "Jean-Noël Chotard"
@@ -1481,8 +1483,9 @@ class OperandoViewerApp(tk.Tk):
                    command=lambda: webbrowser.open(SITE_URL)).pack(fill="x", pady=3)
         ttk.Button(t, text="Open the GitHub page", style="Ghost.TButton",
                    command=lambda: webbrowser.open(PROJECT_URL)).pack(fill="x", pady=3)
-        ttk.Label(t, text=f"Operando XRD viewer  v{__version__}  ·  MIT license",
-                  style="Card.TLabel", foreground=SUBTEXT).pack(anchor="w", pady=(10, 0))
+        ttk.Label(t, text=f"Operando XRD viewer  v{__version__}\n"
+                          "Free to use, not for sale (MIT + Commons Clause)",
+                  style="Card.TLabel", foreground=SUBTEXT, wraplength=310).pack(anchor="w", pady=(10, 0))
 
     def _copy_author_email(self):
         self.clipboard_clear()

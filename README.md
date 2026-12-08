@@ -105,4 +105,10 @@ If this software helps your research, please cite it (see [`CITATION.cff`](CITAT
 
 ## License
 
-[MIT](LICENSE) © 2026 Jean-Noël Chotard
+[MIT with the Commons Clause](LICENSE) © 2026 Jean-Noël Chotard
+
+In short: you may use the software free of charge, **including in a company**, modify it and share it
+for free, keeping the author's name and the license. You may **not sell it**, nor a product or service
+(including paid hosting, consulting or support) whose value comes entirely or substantially from it.
+For anything else, please contact the author.
+
